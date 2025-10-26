@@ -1,0 +1,76 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fffaf5;
+    color: #333;
+    margin: 0;
+    padding: 0 8%;
+}
+
+section {
+    text-align: left;
+    margin: 40px auto;
+    width: 85%;
+    max-width: 900px;
+    line-height: 1.6;
+}
+
+.intro h1 {
+    font-size: 2.5rem;
+    color: #5a3e1b;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #fff;
+    background-color: #5a3e1b;
+    padding: 8px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+.read-more:hover {
+    background-color: #7c5427;
+}
+
+.image-section {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.image-section img {
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.more-images {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #5a3e1b;
+    font-weight: bold;
+}
+
+.more-images:hover {
+    text-decoration: underline;
+}
+
+.trivia h2 {
+    color: #5a3e1b;
+    margin-bottom: 10px;
+}
+
+.trivia ol {
+    text-align: left;
+    font-size: 1.1rem;
+    padding-left: 20px;
+}
